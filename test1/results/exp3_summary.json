@@ -1,0 +1,23 @@
+[
+    {
+        "concurrency": 1,
+        "total_time_s": 120.25418089999584,
+        "throughput_tokens_s": 13.246940672480644,
+        "ttft_median_s": 4.584068649997789,
+        "tpot_median_s": 0.028594124999981433
+    },
+    {
+        "concurrency": 2,
+        "total_time_s": 119.99864779999916,
+        "throughput_tokens_s": 13.466818415265603,
+        "ttft_median_s": 12.118079499996384,
+        "tpot_median_s": 0.028226739000019735
+    },
+    {
+        "concurrency": 4,
+        "total_time_s": 123.9589926999979,
+        "throughput_tokens_s": 13.03656931055416,
+        "ttft_median_s": 27.29609204999724,
+        "tpot_median_s": 0.028931509499998356
+    }
+]
