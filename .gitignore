@@ -7,3 +7,5 @@ optuna.db
 *.pyc
 .idea/
 mlruns/
+test2/data/
+test2/vectors/

@@ -1,0 +1,5742 @@
+{
+  "k=1": [
+    {
+      "claim_id": 36,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.6565139293670654,
+        "usage": {
+          "prompt_tokens": 645,
+          "completion_tokens": 19,
+          "total_tokens": 664,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 261
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 42,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"18174210\", \"sentences\": [2, 8, 9, 10]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "18174210",
+          "sentences": [
+            2,
+            8,
+            9,
+            10
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9827508926391602,
+        "usage": {
+          "prompt_tokens": 853,
+          "completion_tokens": 34,
+          "total_tokens": 887,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 213
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 56,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4709641\", \"sentences\": [1, 2]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4709641",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7905187606811523,
+        "usage": {
+          "prompt_tokens": 520,
+          "completion_tokens": 26,
+          "total_tokens": 546,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 136
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 70,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4414547\", \"sentences\": [5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4414547",
+          "sentences": [
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.0342190265655518,
+        "usage": {
+          "prompt_tokens": 637,
+          "completion_tokens": 23,
+          "total_tokens": 660,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 253
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 99,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7833523750305176,
+        "usage": {
+          "prompt_tokens": 492,
+          "completion_tokens": 19,
+          "total_tokens": 511,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 236
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 130,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27768226\", \"sentences\": [2, 10, 11]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27768226",
+          "sentences": [
+            2,
+            10,
+            11
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8795082569122314,
+        "usage": {
+          "prompt_tokens": 1722,
+          "completion_tokens": 29,
+          "total_tokens": 1751,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 186
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 132,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"3866315\", \"sentences\": [0]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "3866315",
+          "sentences": [
+            0
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7244629859924316,
+        "usage": {
+          "prompt_tokens": 637,
+          "completion_tokens": 23,
+          "total_tokens": 660,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 253
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 143,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"10582939\", \"sentences\": [12, 13]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "10582939",
+          "sentences": [
+            12,
+            13
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8607742786407471,
+        "usage": {
+          "prompt_tokens": 971,
+          "completion_tokens": 26,
+          "total_tokens": 997,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 203
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 171,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12670680\", \"sentences\": [1, 2, 4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12670680",
+          "sentences": [
+            1,
+            2,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9335148334503174,
+        "usage": {
+          "prompt_tokens": 490,
+          "completion_tokens": 31,
+          "total_tokens": 521,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 234
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 183,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12827098\", \"sentences\": [0, 1, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12827098",
+          "sentences": [
+            0,
+            1,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8815774917602539,
+        "usage": {
+          "prompt_tokens": 430,
+          "completion_tokens": 31,
+          "total_tokens": 461,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 174
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 185,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"22975806\", \"sentences\": [0, 1, 9]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "22975806",
+          "sentences": [
+            0,
+            1,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.275862693786621,
+        "usage": {
+          "prompt_tokens": 560,
+          "completion_tokens": 31,
+          "total_tokens": 591,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 176
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 212,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7122719287872314,
+        "usage": {
+          "prompt_tokens": 542,
+          "completion_tokens": 19,
+          "total_tokens": 561,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 158
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 216,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"21366394\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "21366394",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7823553085327148,
+        "usage": {
+          "prompt_tokens": 520,
+          "completion_tokens": 25,
+          "total_tokens": 545,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 136
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 237,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8659875392913818,
+        "usage": {
+          "prompt_tokens": 480,
+          "completion_tokens": 19,
+          "total_tokens": 499,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 224
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 238,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7518041133880615,
+        "usage": {
+          "prompt_tokens": 384,
+          "completion_tokens": 19,
+          "total_tokens": 403,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 256
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 239,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7486436367034912,
+        "usage": {
+          "prompt_tokens": 421,
+          "completion_tokens": 19,
+          "total_tokens": 440,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 165
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 294,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.807358980178833,
+        "usage": {
+          "prompt_tokens": 438,
+          "completion_tokens": 19,
+          "total_tokens": 457,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 182
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 312,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.6959943771362305,
+        "usage": {
+          "prompt_tokens": 523,
+          "completion_tokens": 19,
+          "total_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 267
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 314,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.008390188217163,
+        "usage": {
+          "prompt_tokens": 535,
+          "completion_tokens": 19,
+          "total_tokens": 554,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 151
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 362,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7475621700286865,
+        "usage": {
+          "prompt_tokens": 422,
+          "completion_tokens": 19,
+          "total_tokens": 441,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 166
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 385,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"1032372\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "1032372",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8255553245544434,
+        "usage": {
+          "prompt_tokens": 408,
+          "completion_tokens": 26,
+          "total_tokens": 434,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 152
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 386,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"16495649\", \"sentences\": [8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "16495649",
+          "sentences": [
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9645569324493408,
+        "usage": {
+          "prompt_tokens": 508,
+          "completion_tokens": 23,
+          "total_tokens": 531,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 252
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 411,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"14924526\", \"sentences\": [1, 2, 3]}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "14924526",
+          "sentences": [
+            1,
+            2,
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.060210943222046,
+        "usage": {
+          "prompt_tokens": 358,
+          "completion_tokens": 29,
+          "total_tokens": 387,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 230
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 421,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.879784345626831,
+        "usage": {
+          "prompt_tokens": 510,
+          "completion_tokens": 19,
+          "total_tokens": 529,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 254
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 436,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"14637235\", \"sentences\": [1]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "14637235",
+          "sentences": [
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7667038440704346,
+        "usage": {
+          "prompt_tokens": 473,
+          "completion_tokens": 23,
+          "total_tokens": 496,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 217
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 437,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9634120464324951,
+        "usage": {
+          "prompt_tokens": 391,
+          "completion_tokens": 19,
+          "total_tokens": 410,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 263
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 440,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7868392467498779,
+        "usage": {
+          "prompt_tokens": 526,
+          "completion_tokens": 19,
+          "total_tokens": 545,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 270
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 452,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"9196472\", \"sentences\": [0, 1, 8]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "9196472",
+          "sentences": [
+            0,
+            1,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8533022403717041,
+        "usage": {
+          "prompt_tokens": 591,
+          "completion_tokens": 31,
+          "total_tokens": 622,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 207
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 478,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"14767844\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "14767844",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8151035308837891,
+        "usage": {
+          "prompt_tokens": 440,
+          "completion_tokens": 22,
+          "total_tokens": 462,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 184
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 491,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"56893404\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "56893404",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9270005226135254,
+        "usage": {
+          "prompt_tokens": 399,
+          "completion_tokens": 22,
+          "total_tokens": 421,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 271
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 507,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"7433668\", \"sentences\": [4, 5, 6, 7]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "7433668",
+          "sentences": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8501741886138916,
+        "usage": {
+          "prompt_tokens": 562,
+          "completion_tokens": 32,
+          "total_tokens": 594,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 178
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 513,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12770738\", \"sentences\": [6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12770738",
+          "sentences": [
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7484169006347656,
+        "usage": {
+          "prompt_tokens": 687,
+          "completion_tokens": 28,
+          "total_tokens": 715,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 175
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 514,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"16256507\", \"sentences\": [7, 8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "16256507",
+          "sentences": [
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8058488368988037,
+        "usage": {
+          "prompt_tokens": 722,
+          "completion_tokens": 26,
+          "total_tokens": 748,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 210
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 521,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"34873974\", \"sentences\": [14]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "34873974",
+          "sentences": [
+            14
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7683854103088379,
+        "usage": {
+          "prompt_tokens": 972,
+          "completion_tokens": 23,
+          "total_tokens": 995,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 204
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 527,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7408473491668701,
+        "usage": {
+          "prompt_tokens": 486,
+          "completion_tokens": 19,
+          "total_tokens": 505,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 230
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 535,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7157623767852783,
+        "usage": {
+          "prompt_tokens": 920,
+          "completion_tokens": 19,
+          "total_tokens": 939,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 152
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 554,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.1799285411834717,
+        "usage": {
+          "prompt_tokens": 556,
+          "completion_tokens": 19,
+          "total_tokens": 575,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 172
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 569,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7996444702148438,
+        "usage": {
+          "prompt_tokens": 365,
+          "completion_tokens": 19,
+          "total_tokens": 384,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 237
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 578,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"8764879\", \"sentences\": [7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8764879",
+          "sentences": [
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8151836395263672,
+        "usage": {
+          "prompt_tokens": 590,
+          "completion_tokens": 25,
+          "total_tokens": 615,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 206
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 598,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"25742130\", \"sentences\": [6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "25742130",
+          "sentences": [
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.79903244972229,
+        "usage": {
+          "prompt_tokens": 596,
+          "completion_tokens": 28,
+          "total_tokens": 624,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 212
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 613,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"9638032\", \"sentences\": [3, 4, 5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9638032",
+          "sentences": [
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8139867782592773,
+        "usage": {
+          "prompt_tokens": 506,
+          "completion_tokens": 29,
+          "total_tokens": 535,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 250
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 636,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"24294572\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "24294572",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9644033908843994,
+        "usage": {
+          "prompt_tokens": 571,
+          "completion_tokens": 28,
+          "total_tokens": 599,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 187
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 660,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.717724084854126,
+        "usage": {
+          "prompt_tokens": 461,
+          "completion_tokens": 19,
+          "total_tokens": 480,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 205
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 692,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8999853134155273,
+        "usage": {
+          "prompt_tokens": 730,
+          "completion_tokens": 19,
+          "total_tokens": 749,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 218
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 756,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27134527\", \"sentences\": [0, 1]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27134527",
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7295520305633545,
+        "usage": {
+          "prompt_tokens": 433,
+          "completion_tokens": 26,
+          "total_tokens": 459,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 177
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 768,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9246432781219482,
+        "usage": {
+          "prompt_tokens": 567,
+          "completion_tokens": 19,
+          "total_tokens": 586,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 183
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 775,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.123687982559204,
+        "usage": {
+          "prompt_tokens": 531,
+          "completion_tokens": 19,
+          "total_tokens": 550,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 275
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 785,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8171985149383545,
+        "usage": {
+          "prompt_tokens": 651,
+          "completion_tokens": 19,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 267
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 793,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"23403754\", \"sentences\": [2, 3, 5, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "23403754",
+          "sentences": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7937071323394775,
+        "usage": {
+          "prompt_tokens": 480,
+          "completion_tokens": 34,
+          "total_tokens": 514,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 224
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 805,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"22180793\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "22180793",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7793314456939697,
+        "usage": {
+          "prompt_tokens": 501,
+          "completion_tokens": 26,
+          "total_tokens": 527,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 245
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 811,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"19799455\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "19799455",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7956593036651611,
+        "usage": {
+          "prompt_tokens": 602,
+          "completion_tokens": 25,
+          "total_tokens": 627,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 218
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 830,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8978121280670166,
+        "usage": {
+          "prompt_tokens": 554,
+          "completion_tokens": 19,
+          "total_tokens": 573,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 170
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 845,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.0694282054901123,
+        "usage": {
+          "prompt_tokens": 337,
+          "completion_tokens": 19,
+          "total_tokens": 356,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 209
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 859,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"22049489\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "22049489",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7461347579956055,
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 25,
+          "total_tokens": 496,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 215
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 873,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"4345757\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "4345757",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7322297096252441,
+        "usage": {
+          "prompt_tokens": 387,
+          "completion_tokens": 25,
+          "total_tokens": 412,
+          "prompt_tokens_details": {
+            "cached_tokens": 128
+          },
+          "prompt_cache_hit_tokens": 128,
+          "prompt_cache_miss_tokens": 259
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 880,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"8426046\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "8426046",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7898378372192383,
+        "usage": {
+          "prompt_tokens": 443,
+          "completion_tokens": 23,
+          "total_tokens": 466,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 187
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 882,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"14803797\", \"sentences\": [2]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "14803797",
+          "sentences": [
+            2
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8456552028656006,
+        "usage": {
+          "prompt_tokens": 547,
+          "completion_tokens": 25,
+          "total_tokens": 572,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 163
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 903,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"10648422\", \"sentences\": [4, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "10648422",
+          "sentences": [
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8127734661102295,
+        "usage": {
+          "prompt_tokens": 484,
+          "completion_tokens": 28,
+          "total_tokens": 512,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 228
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 904,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"7370282\", \"sentences\": [4, 5, 6]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "7370282",
+          "sentences": [
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.753244161605835,
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 29,
+          "total_tokens": 522,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 237
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 913,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7966084480285645,
+        "usage": {
+          "prompt_tokens": 740,
+          "completion_tokens": 19,
+          "total_tokens": 759,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 228
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 922,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"17077004\", \"sentences\": [7, 9]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "17077004",
+          "sentences": [
+            7,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7829749584197998,
+        "usage": {
+          "prompt_tokens": 655,
+          "completion_tokens": 28,
+          "total_tokens": 683,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 143
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 957,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"123859\", \"sentences\": [1, 2, 3, 5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "123859",
+          "sentences": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9640669822692871,
+        "usage": {
+          "prompt_tokens": 467,
+          "completion_tokens": 31,
+          "total_tokens": 498,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 211
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 960,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"8780599\", \"sentences\": [5, 6, 7]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "8780599",
+          "sentences": [
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7443733215332031,
+        "usage": {
+          "prompt_tokens": 545,
+          "completion_tokens": 29,
+          "total_tokens": 574,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 161
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 971,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"46695481\", \"sentences\": [0, 6, 7, 9]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "46695481",
+          "sentences": [
+            0,
+            6,
+            7,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8175852298736572,
+        "usage": {
+          "prompt_tokens": 781,
+          "completion_tokens": 32,
+          "total_tokens": 813,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 141
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 975,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8285841941833496,
+        "usage": {
+          "prompt_tokens": 503,
+          "completion_tokens": 19,
+          "total_tokens": 522,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 247
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 982,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"2988714\", \"sentences\": [6]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "2988714",
+          "sentences": [
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.6673665046691895,
+        "usage": {
+          "prompt_tokens": 450,
+          "completion_tokens": 23,
+          "total_tokens": 473,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 194
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1014,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8986170291900635,
+        "usage": {
+          "prompt_tokens": 421,
+          "completion_tokens": 19,
+          "total_tokens": 440,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 165
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1021,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.704888105392456,
+        "usage": {
+          "prompt_tokens": 575,
+          "completion_tokens": 19,
+          "total_tokens": 594,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 191
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1029,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"11899391\", \"sentences\": [2, 6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "11899391",
+          "sentences": [
+            2,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8907732963562012,
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 31,
+          "total_tokens": 599,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 184
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1086,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"39281140\", \"sentences\": [1, 7, 9]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "39281140",
+          "sentences": [
+            1,
+            7,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8347916603088379,
+        "usage": {
+          "prompt_tokens": 744,
+          "completion_tokens": 29,
+          "total_tokens": 773,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 232
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1089,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"17628888\", \"sentences\": [5, 7, 8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "17628888",
+          "sentences": [
+            5,
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7562079429626465,
+        "usage": {
+          "prompt_tokens": 605,
+          "completion_tokens": 29,
+          "total_tokens": 634,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 221
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1107,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"29381091\", \"sentences\": [1, 2, 3]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "29381091",
+          "sentences": [
+            1,
+            2,
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8355331420898438,
+        "usage": {
+          "prompt_tokens": 476,
+          "completion_tokens": 29,
+          "total_tokens": 505,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 220
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1110,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"8529693\", \"sentences\": [6, 12]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8529693",
+          "sentences": [
+            6,
+            12
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7853848934173584,
+        "usage": {
+          "prompt_tokens": 715,
+          "completion_tokens": 28,
+          "total_tokens": 743,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 203
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1121,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.749351978302002,
+        "usage": {
+          "prompt_tokens": 621,
+          "completion_tokens": 19,
+          "total_tokens": 640,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 237
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1130,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"17997584\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "17997584",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7951302528381348,
+        "usage": {
+          "prompt_tokens": 453,
+          "completion_tokens": 25,
+          "total_tokens": 478,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 197
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1132,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7659885883331299,
+        "usage": {
+          "prompt_tokens": 438,
+          "completion_tokens": 19,
+          "total_tokens": 457,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 182
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1137,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"33370\", \"sentences\": [9]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "33370",
+          "sentences": [
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7784717082977295,
+        "usage": {
+          "prompt_tokens": 639,
+          "completion_tokens": 24,
+          "total_tokens": 663,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 255
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1144,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"10071552\", \"sentences\": [4, 5, 8]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "10071552",
+          "sentences": [
+            4,
+            5,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7943980693817139,
+        "usage": {
+          "prompt_tokens": 769,
+          "completion_tokens": 31,
+          "total_tokens": 800,
+          "prompt_tokens_details": {
+            "cached_tokens": 635
+          },
+          "prompt_cache_hit_tokens": 635,
+          "prompt_cache_miss_tokens": 134
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1191,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.6753940582275391,
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 19,
+          "total_tokens": 587,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 568
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1232,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"13905670\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "13905670",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7756409645080566,
+        "usage": {
+          "prompt_tokens": 445,
+          "completion_tokens": 25,
+          "total_tokens": 470,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 189
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1270,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"13900610\", \"sentences\": [8]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "13900610",
+          "sentences": [
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7535407543182373,
+        "usage": {
+          "prompt_tokens": 864,
+          "completion_tokens": 25,
+          "total_tokens": 889,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 224
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1272,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7981240749359131,
+        "usage": {
+          "prompt_tokens": 460,
+          "completion_tokens": 19,
+          "total_tokens": 479,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 204
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1274,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7416913509368896,
+        "usage": {
+          "prompt_tokens": 563,
+          "completion_tokens": 19,
+          "total_tokens": 582,
+          "prompt_tokens_details": {
+            "cached_tokens": 384
+          },
+          "prompt_cache_hit_tokens": 384,
+          "prompt_cache_miss_tokens": 179
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1279,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7550160884857178,
+        "usage": {
+          "prompt_tokens": 419,
+          "completion_tokens": 19,
+          "total_tokens": 438,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 163
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1298,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"11718220\", \"sentences\": [11, 13]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "11718220",
+          "sentences": [
+            11,
+            13
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8553867340087891,
+        "usage": {
+          "prompt_tokens": 789,
+          "completion_tokens": 26,
+          "total_tokens": 815,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 149
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1320,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"16284655\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "16284655",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.839653730392456,
+        "usage": {
+          "prompt_tokens": 471,
+          "completion_tokens": 28,
+          "total_tokens": 499,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 215
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1336,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7214770317077637,
+        "usage": {
+          "prompt_tokens": 455,
+          "completion_tokens": 19,
+          "total_tokens": 474,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 199
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1370,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"2425364\", \"sentences\": [10, 12]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "2425364",
+          "sentences": [
+            10,
+            12
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7334928512573242,
+        "usage": {
+          "prompt_tokens": 682,
+          "completion_tokens": 28,
+          "total_tokens": 710,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 170
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1382,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"17755060\", \"sentences\": [1, 3, 5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "17755060",
+          "sentences": [
+            1,
+            3,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9417693614959717,
+        "usage": {
+          "prompt_tokens": 433,
+          "completion_tokens": 29,
+          "total_tokens": 462,
+          "prompt_tokens_details": {
+            "cached_tokens": 256
+          },
+          "prompt_cache_hit_tokens": 256,
+          "prompt_cache_miss_tokens": 177
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1385,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"306006\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "306006",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7733678817749023,
+        "usage": {
+          "prompt_tokens": 385,
+          "completion_tokens": 27,
+          "total_tokens": 412,
+          "prompt_tokens_details": {
+            "cached_tokens": 251
+          },
+          "prompt_cache_hit_tokens": 251,
+          "prompt_cache_miss_tokens": 134
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "CONTRADICT"
+      }
+    }
+  ],
+  "k=5": [
+    {
+      "claim_id": 36,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8323168754577637,
+        "usage": {
+          "prompt_tokens": 2030,
+          "completion_tokens": 19,
+          "total_tokens": 2049,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 366
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 42,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"18174210\", \"sentences\": [2, 8, 9, 10]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "18174210",
+          "sentences": [
+            2,
+            8,
+            9,
+            10
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7532243728637695,
+        "usage": {
+          "prompt_tokens": 1891,
+          "completion_tokens": 34,
+          "total_tokens": 1925,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 227
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 56,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4709641\", \"sentences\": [1, 2]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4709641",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.877748966217041,
+        "usage": {
+          "prompt_tokens": 1868,
+          "completion_tokens": 26,
+          "total_tokens": 1894,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 844
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 70,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4414547\", \"sentences\": [5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4414547",
+          "sentences": [
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.6845147609710693,
+        "usage": {
+          "prompt_tokens": 1872,
+          "completion_tokens": 23,
+          "total_tokens": 1895,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 720
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 99,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7617993354797363,
+        "usage": {
+          "prompt_tokens": 1853,
+          "completion_tokens": 19,
+          "total_tokens": 1872,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 829
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 130,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27768226\", \"sentences\": [2, 10, 11]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27768226",
+          "sentences": [
+            2,
+            10,
+            11
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9669411182403564,
+        "usage": {
+          "prompt_tokens": 2012,
+          "completion_tokens": 29,
+          "total_tokens": 2041,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 220
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 132,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"3866315\", \"sentences\": [0]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "3866315",
+          "sentences": [
+            0
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8601899147033691,
+        "usage": {
+          "prompt_tokens": 1854,
+          "completion_tokens": 23,
+          "total_tokens": 1877,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 702
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 143,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"10582939\", \"sentences\": [12, 13]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "10582939",
+          "sentences": [
+            12,
+            13
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8180873394012451,
+        "usage": {
+          "prompt_tokens": 1920,
+          "completion_tokens": 26,
+          "total_tokens": 1946,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 256
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 171,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12670680\", \"sentences\": [1, 4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12670680",
+          "sentences": [
+            1,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.0330562591552734,
+        "usage": {
+          "prompt_tokens": 1742,
+          "completion_tokens": 28,
+          "total_tokens": 1770,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 590
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 183,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12827098\", \"sentences\": [1, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12827098",
+          "sentences": [
+            1,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8709964752197266,
+        "usage": {
+          "prompt_tokens": 1755,
+          "completion_tokens": 28,
+          "total_tokens": 1783,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 859
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 185,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"18340282\", \"sentences\": [0, 3, 6]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "18340282",
+          "sentences": [
+            0,
+            3,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8415536880493164,
+        "usage": {
+          "prompt_tokens": 1879,
+          "completion_tokens": 31,
+          "total_tokens": 1910,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 599
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 212,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7946748733520508,
+        "usage": {
+          "prompt_tokens": 1933,
+          "completion_tokens": 19,
+          "total_tokens": 1952,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 909
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 216,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"21366394\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "21366394",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8694455623626709,
+        "usage": {
+          "prompt_tokens": 1827,
+          "completion_tokens": 25,
+          "total_tokens": 1852,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 1059
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 237,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8972420692443848,
+        "usage": {
+          "prompt_tokens": 1920,
+          "completion_tokens": 19,
+          "total_tokens": 1939,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 640
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 238,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8540868759155273,
+        "usage": {
+          "prompt_tokens": 1601,
+          "completion_tokens": 19,
+          "total_tokens": 1620,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 833
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 239,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7100105285644531,
+        "usage": {
+          "prompt_tokens": 1721,
+          "completion_tokens": 19,
+          "total_tokens": 1740,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 569
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 294,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7717177867889404,
+        "usage": {
+          "prompt_tokens": 1770,
+          "completion_tokens": 19,
+          "total_tokens": 1789,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 746
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 312,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.786557674407959,
+        "usage": {
+          "prompt_tokens": 1830,
+          "completion_tokens": 19,
+          "total_tokens": 1849,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 934
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 314,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"544971\", \"sentences\": [1]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "544971",
+          "sentences": [
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7954268455505371,
+        "usage": {
+          "prompt_tokens": 1865,
+          "completion_tokens": 22,
+          "total_tokens": 1887,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 841
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 362,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7677195072174072,
+        "usage": {
+          "prompt_tokens": 1386,
+          "completion_tokens": 19,
+          "total_tokens": 1405,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 490
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 385,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"9767444\", \"sentences\": [2, 4, 6]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9767444",
+          "sentences": [
+            2,
+            4,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9228847026824951,
+        "usage": {
+          "prompt_tokens": 1743,
+          "completion_tokens": 29,
+          "total_tokens": 1772,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 719
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 386,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"16495649\", \"sentences\": [8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "16495649",
+          "sentences": [
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.699836015701294,
+        "usage": {
+          "prompt_tokens": 2037,
+          "completion_tokens": 23,
+          "total_tokens": 2060,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 885
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 411,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7392303943634033,
+        "usage": {
+          "prompt_tokens": 1906,
+          "completion_tokens": 19,
+          "total_tokens": 1925,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 626
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 421,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8416104316711426,
+        "usage": {
+          "prompt_tokens": 1253,
+          "completion_tokens": 19,
+          "total_tokens": 1272,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 485
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 436,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"14637235\", \"sentences\": [1]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "14637235",
+          "sentences": [
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8173367977142334,
+        "usage": {
+          "prompt_tokens": 1550,
+          "completion_tokens": 23,
+          "total_tokens": 1573,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 654
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 437,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.0275278091430664,
+        "usage": {
+          "prompt_tokens": 1796,
+          "completion_tokens": 19,
+          "total_tokens": 1815,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 644
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 440,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.5039751529693604,
+        "usage": {
+          "prompt_tokens": 1873,
+          "completion_tokens": 19,
+          "total_tokens": 1892,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 593
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 452,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12804937\", \"sentences\": [0, 1]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12804937",
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.003976583480835,
+        "usage": {
+          "prompt_tokens": 1513,
+          "completion_tokens": 28,
+          "total_tokens": 1541,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 489
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 478,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7632346153259277,
+        "usage": {
+          "prompt_tokens": 1571,
+          "completion_tokens": 19,
+          "total_tokens": 1590,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 675
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 491,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9585597515106201,
+        "usage": {
+          "prompt_tokens": 1910,
+          "completion_tokens": 19,
+          "total_tokens": 1929,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 758
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 507,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"7433668\", \"sentences\": [4, 5, 6, 7]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "7433668",
+          "sentences": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.751645565032959,
+        "usage": {
+          "prompt_tokens": 1883,
+          "completion_tokens": 32,
+          "total_tokens": 1915,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 603
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 513,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12770738\", \"sentences\": [6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12770738",
+          "sentences": [
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9895908832550049,
+        "usage": {
+          "prompt_tokens": 2018,
+          "completion_tokens": 28,
+          "total_tokens": 2046,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 354
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 514,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"16256507\", \"sentences\": [7, 8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "16256507",
+          "sentences": [
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7669861316680908,
+        "usage": {
+          "prompt_tokens": 2008,
+          "completion_tokens": 26,
+          "total_tokens": 2034,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 344
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 521,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"34873974\", \"sentences\": [14]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "34873974",
+          "sentences": [
+            14
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.0286996364593506,
+        "usage": {
+          "prompt_tokens": 1989,
+          "completion_tokens": 23,
+          "total_tokens": 2012,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 197
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 527,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.3303382396697998,
+        "usage": {
+          "prompt_tokens": 1693,
+          "completion_tokens": 19,
+          "total_tokens": 1712,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 797
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 535,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7954521179199219,
+        "usage": {
+          "prompt_tokens": 2013,
+          "completion_tokens": 19,
+          "total_tokens": 2032,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 221
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 554,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9709362983703613,
+        "usage": {
+          "prompt_tokens": 1740,
+          "completion_tokens": 19,
+          "total_tokens": 1759,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 588
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 569,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"23460562\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "23460562",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.0049748420715332,
+        "usage": {
+          "prompt_tokens": 1158,
+          "completion_tokens": 23,
+          "total_tokens": 1181,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 390
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 578,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"8764879\", \"sentences\": [7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8764879",
+          "sentences": [
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7315027713775635,
+        "usage": {
+          "prompt_tokens": 1686,
+          "completion_tokens": 25,
+          "total_tokens": 1711,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 662
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 598,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"25742130\", \"sentences\": [6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "25742130",
+          "sentences": [
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.2646679878234863,
+        "usage": {
+          "prompt_tokens": 2022,
+          "completion_tokens": 28,
+          "total_tokens": 2050,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 230
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 613,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"9638032\", \"sentences\": [3, 4, 5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9638032",
+          "sentences": [
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9573960304260254,
+        "usage": {
+          "prompt_tokens": 1844,
+          "completion_tokens": 29,
+          "total_tokens": 1873,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 564
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 636,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"24294572\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "24294572",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7713713645935059,
+        "usage": {
+          "prompt_tokens": 1854,
+          "completion_tokens": 25,
+          "total_tokens": 1879,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 318
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 660,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.913564920425415,
+        "usage": {
+          "prompt_tokens": 2041,
+          "completion_tokens": 19,
+          "total_tokens": 2060,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 761
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 692,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.096405029296875,
+        "usage": {
+          "prompt_tokens": 1973,
+          "completion_tokens": 19,
+          "total_tokens": 1992,
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "prompt_cache_hit_tokens": 1408,
+          "prompt_cache_miss_tokens": 565
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 756,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27134527\", \"sentences\": [0, 1]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27134527",
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8096706867218018,
+        "usage": {
+          "prompt_tokens": 1586,
+          "completion_tokens": 26,
+          "total_tokens": 1612,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 690
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 768,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9343159198760986,
+        "usage": {
+          "prompt_tokens": 1862,
+          "completion_tokens": 19,
+          "total_tokens": 1881,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 326
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 775,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.081768274307251,
+        "usage": {
+          "prompt_tokens": 1664,
+          "completion_tokens": 19,
+          "total_tokens": 1683,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 640
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 785,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8993840217590332,
+        "usage": {
+          "prompt_tokens": 1881,
+          "completion_tokens": 19,
+          "total_tokens": 1900,
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "prompt_cache_hit_tokens": 1408,
+          "prompt_cache_miss_tokens": 473
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 793,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"8551160\", \"sentences\": [1]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8551160",
+          "sentences": [
+            1
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.191439151763916,
+        "usage": {
+          "prompt_tokens": 1471,
+          "completion_tokens": 25,
+          "total_tokens": 1496,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 703
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 805,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"22180793\", \"sentences\": [3, 4]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "22180793",
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7945268154144287,
+        "usage": {
+          "prompt_tokens": 1724,
+          "completion_tokens": 26,
+          "total_tokens": 1750,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 700
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 811,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"19799455\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "19799455",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9305543899536133,
+        "usage": {
+          "prompt_tokens": 1818,
+          "completion_tokens": 25,
+          "total_tokens": 1843,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 666
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 830,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9728353023529053,
+        "usage": {
+          "prompt_tokens": 1695,
+          "completion_tokens": 19,
+          "total_tokens": 1714,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 799
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 845,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8029100894927979,
+        "usage": {
+          "prompt_tokens": 1526,
+          "completion_tokens": 19,
+          "total_tokens": 1545,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 758
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 859,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"22049489\", \"sentences\": [3, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "22049489",
+          "sentences": [
+            3,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8059709072113037,
+        "usage": {
+          "prompt_tokens": 1746,
+          "completion_tokens": 28,
+          "total_tokens": 1774,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 722
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 873,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"29025270\", \"sentences\": [0, 1, 2, 3, 4, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "29025270",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.1539924144744873,
+        "usage": {
+          "prompt_tokens": 1863,
+          "completion_tokens": 40,
+          "total_tokens": 1903,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 839
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 880,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"8426046\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "8426046",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8995771408081055,
+        "usage": {
+          "prompt_tokens": 1889,
+          "completion_tokens": 23,
+          "total_tokens": 1912,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 737
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 882,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"14803797\", \"sentences\": [2]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "14803797",
+          "sentences": [
+            2
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.0957984924316406,
+        "usage": {
+          "prompt_tokens": 1942,
+          "completion_tokens": 25,
+          "total_tokens": 1967,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 150
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 903,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"10648422\", \"sentences\": [4, 5]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "10648422",
+          "sentences": [
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8940083980560303,
+        "usage": {
+          "prompt_tokens": 1818,
+          "completion_tokens": 28,
+          "total_tokens": 1846,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 666
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 904,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"7370282\", \"sentences\": [4, 5, 6]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "7370282",
+          "sentences": [
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8362925052642822,
+        "usage": {
+          "prompt_tokens": 1787,
+          "completion_tokens": 29,
+          "total_tokens": 1816,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 635
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 913,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8340132236480713,
+        "usage": {
+          "prompt_tokens": 1855,
+          "completion_tokens": 19,
+          "total_tokens": 1874,
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "prompt_cache_hit_tokens": 1408,
+          "prompt_cache_miss_tokens": 447
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 922,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"17077004\", \"sentences\": [7, 9]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "17077004",
+          "sentences": [
+            7,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7523620128631592,
+        "usage": {
+          "prompt_tokens": 2051,
+          "completion_tokens": 28,
+          "total_tokens": 2079,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 259
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 957,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"123859\", \"sentences\": [1, 2, 3]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "123859",
+          "sentences": [
+            1,
+            2,
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7950787544250488,
+        "usage": {
+          "prompt_tokens": 1709,
+          "completion_tokens": 28,
+          "total_tokens": 1737,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 685
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 960,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"8780599\", \"sentences\": [5, 6, 7, 8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "8780599",
+          "sentences": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.1393132209777832,
+        "usage": {
+          "prompt_tokens": 1916,
+          "completion_tokens": 32,
+          "total_tokens": 1948,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 636
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 971,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27873158\", \"sentences\": [0, 15, 21]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27873158",
+          "sentences": [
+            0,
+            15,
+            21
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8168580532073975,
+        "usage": {
+          "prompt_tokens": 2041,
+          "completion_tokens": 29,
+          "total_tokens": 2070,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 249
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 975,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 1.0159313678741455,
+        "usage": {
+          "prompt_tokens": 1811,
+          "completion_tokens": 19,
+          "total_tokens": 1830,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 787
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 982,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"2988714\", \"sentences\": [4, 6]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "2988714",
+          "sentences": [
+            4,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8843441009521484,
+        "usage": {
+          "prompt_tokens": 1404,
+          "completion_tokens": 26,
+          "total_tokens": 1430,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 636
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1014,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7402970790863037,
+        "usage": {
+          "prompt_tokens": 1468,
+          "completion_tokens": 19,
+          "total_tokens": 1487,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 700
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1021,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8315324783325195,
+        "usage": {
+          "prompt_tokens": 1813,
+          "completion_tokens": 19,
+          "total_tokens": 1832,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 917
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1029,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"11899391\", \"sentences\": [2, 6, 7]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "11899391",
+          "sentences": [
+            2,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.821190357208252,
+        "usage": {
+          "prompt_tokens": 1676,
+          "completion_tokens": 31,
+          "total_tokens": 1707,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 780
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1086,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"39281140\", \"sentences\": [1, 7, 9]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "39281140",
+          "sentences": [
+            1,
+            7,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8292534351348877,
+        "usage": {
+          "prompt_tokens": 1960,
+          "completion_tokens": 29,
+          "total_tokens": 1989,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 296
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1089,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"17628888\", \"sentences\": [5, 7, 8]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "17628888",
+          "sentences": [
+            5,
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8342018127441406,
+        "usage": {
+          "prompt_tokens": 1947,
+          "completion_tokens": 29,
+          "total_tokens": 1976,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 795
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1107,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"20532591\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "20532591",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.159677267074585,
+        "usage": {
+          "prompt_tokens": 1437,
+          "completion_tokens": 23,
+          "total_tokens": 1460,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 541
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1110,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"8529693\", \"sentences\": [6, 12]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8529693",
+          "sentences": [
+            6,
+            12
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9569356441497803,
+        "usage": {
+          "prompt_tokens": 1992,
+          "completion_tokens": 28,
+          "total_tokens": 2020,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 200
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1121,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4456756\", \"sentences\": [3, 5, 7]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4456756",
+          "sentences": [
+            3,
+            5,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.033121109008789,
+        "usage": {
+          "prompt_tokens": 1805,
+          "completion_tokens": 29,
+          "total_tokens": 1834,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 653
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1130,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"17997584\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "17997584",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8152689933776855,
+        "usage": {
+          "prompt_tokens": 1772,
+          "completion_tokens": 25,
+          "total_tokens": 1797,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152
+          },
+          "prompt_cache_hit_tokens": 1152,
+          "prompt_cache_miss_tokens": 620
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1132,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8348426818847656,
+        "usage": {
+          "prompt_tokens": 1469,
+          "completion_tokens": 19,
+          "total_tokens": 1488,
+          "prompt_tokens_details": {
+            "cached_tokens": 768
+          },
+          "prompt_cache_hit_tokens": 768,
+          "prompt_cache_miss_tokens": 701
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1137,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"33370\", \"sentences\": [9]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "33370",
+          "sentences": [
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8417584896087646,
+        "usage": {
+          "prompt_tokens": 1830,
+          "completion_tokens": 24,
+          "total_tokens": 1854,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 806
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1144,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"10071552\", \"sentences\": [4, 5, 8]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "10071552",
+          "sentences": [
+            4,
+            5,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.8709812164306641,
+        "usage": {
+          "prompt_tokens": 2093,
+          "completion_tokens": 31,
+          "total_tokens": 2124,
+          "prompt_tokens_details": {
+            "cached_tokens": 1664
+          },
+          "prompt_cache_hit_tokens": 1664,
+          "prompt_cache_miss_tokens": 429
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1191,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7357182502746582,
+        "usage": {
+          "prompt_tokens": 1510,
+          "completion_tokens": 19,
+          "total_tokens": 1529,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "prompt_cache_hit_tokens": 512,
+          "prompt_cache_miss_tokens": 998
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1232,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"13905670\", \"sentences\": [3]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "13905670",
+          "sentences": [
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7817480564117432,
+        "usage": {
+          "prompt_tokens": 1782,
+          "completion_tokens": 25,
+          "total_tokens": 1807,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 886
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1270,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"13900610\", \"sentences\": [8]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "13900610",
+          "sentences": [
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7229297161102295,
+        "usage": {
+          "prompt_tokens": 2054,
+          "completion_tokens": 25,
+          "total_tokens": 2079,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 518
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1272,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.8708529472351074,
+        "usage": {
+          "prompt_tokens": 1604,
+          "completion_tokens": 19,
+          "total_tokens": 1623,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 708
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1274,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.9978673458099365,
+        "usage": {
+          "prompt_tokens": 1838,
+          "completion_tokens": 19,
+          "total_tokens": 1857,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 814
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1279,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.901831865310669,
+        "usage": {
+          "prompt_tokens": 1908,
+          "completion_tokens": 19,
+          "total_tokens": 1927,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280
+          },
+          "prompt_cache_hit_tokens": 1280,
+          "prompt_cache_miss_tokens": 628
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1298,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"11718220\", \"sentences\": [11, 13]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "11718220",
+          "sentences": [
+            11,
+            13
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9593815803527832,
+        "usage": {
+          "prompt_tokens": 1998,
+          "completion_tokens": 26,
+          "total_tokens": 2024,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792
+          },
+          "prompt_cache_hit_tokens": 1792,
+          "prompt_cache_miss_tokens": 206
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1320,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"16284655\", \"sentences\": [3, 4, 6]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "16284655",
+          "sentences": [
+            3,
+            4,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7677407264709473,
+        "usage": {
+          "prompt_tokens": 1559,
+          "completion_tokens": 31,
+          "total_tokens": 1590,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 535
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1336,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": null, \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": null,
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 0.7894954681396484,
+        "usage": {
+          "prompt_tokens": 1783,
+          "completion_tokens": 19,
+          "total_tokens": 1802,
+          "prompt_tokens_details": {
+            "cached_tokens": 896
+          },
+          "prompt_cache_hit_tokens": 896,
+          "prompt_cache_miss_tokens": 887
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 1370,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"2425364\", \"sentences\": [10, 12]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "2425364",
+          "sentences": [
+            10,
+            12
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 1.3883955478668213,
+        "usage": {
+          "prompt_tokens": 1935,
+          "completion_tokens": 28,
+          "total_tokens": 1963,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 399
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 1382,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"17755060\", \"sentences\": [1, 3, 5]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "17755060",
+          "sentences": [
+            1,
+            3,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.9129960536956787,
+        "usage": {
+          "prompt_tokens": 1627,
+          "completion_tokens": 29,
+          "total_tokens": 1656,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024
+          },
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 603
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 1385,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"306006\", \"sentences\": [4]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "306006",
+          "sentences": [
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 0.7802073955535889,
+        "usage": {
+          "prompt_tokens": 1454,
+          "completion_tokens": 24,
+          "total_tokens": 1478,
+          "prompt_tokens_details": {
+            "cached_tokens": 640
+          },
+          "prompt_cache_hit_tokens": 640,
+          "prompt_cache_miss_tokens": 814
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "SUPPORT",
+        "pred_label": "CONTRADICT"
+      }
+    }
+  ]
+}

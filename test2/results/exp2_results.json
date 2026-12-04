@@ -1,0 +1,3957 @@
+{
+  "k=1": [
+    {
+      "claim_id": 36,
+      "raw": {
+        "raw_response": "{\"label",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 11.474120855331421,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 42,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"18174210\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "18174210",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 6.418633222579956,
+        "usage": {
+          "prompt_tokens": 844,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 56,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4709641\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4709641",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.455326795578003,
+        "usage": {
+          "prompt_tokens": 452,
+          "completion_tokens": 41
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 70,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4414547\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7,\n 8\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4414547",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 6.059698104858398,
+        "usage": {
+          "prompt_tokens": 558,
+          "completion_tokens": 50
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 99,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"44947611\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "44947611",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.436831712722778,
+        "usage": {
+          "prompt_tokens": 412,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 130,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27768226\", \"sentences\": [2, 10, 11, 26, 27, 29, 30, 31, 36, 38, 39, 40, 41]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27768226",
+          "sentences": [
+            2,
+            10,
+            11,
+            26,
+            27,
+            29,
+            30,
+            31,
+            36,
+            38,
+            39,
+            40,
+            41
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 11.44512152671814,
+        "usage": {
+          "prompt_tokens": 1636,
+          "completion_tokens": 60
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 132,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"3866315\", \"sentences\": [\n  0,\n  2,\n  3,\n  5,\n  6\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "3866315",
+          "sentences": [
+            0,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.979269504547119,
+        "usage": {
+          "prompt_tokens": 591,
+          "completion_tokens": 43
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 143,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"10582939\", \"sentences\": [\n    12,\n    12\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "10582939",
+          "sentences": [
+            12,
+            12
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 7.154743194580078,
+        "usage": {
+          "prompt_tokens": 918,
+          "completion_tokens": 31
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 171,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12670680\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n8888888888888888",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.519397974014282,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 183,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12827098\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12827098",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.383558034896851,
+        "usage": {
+          "prompt_tokens": 383,
+          "completion_tokens": 25
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 185,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.36439061164856,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 212,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.0404276847839355,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 216,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.023306369781494,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 237,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.8753836154937744,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 238,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.2584052085876465,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 239,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.4840850830078125,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 294,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.679725408554077,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 312,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"14464451\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "14464451",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.495630264282227,
+        "usage": {
+          "prompt_tokens": 434,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 314,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"2638387\", \"sentences\": [\n 0,\n 8888888888888888",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.403035879135132,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 362,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"9705208\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "9705208",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.302966833114624,
+        "usage": {
+          "prompt_tokens": 353,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 385,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"1032372\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "1032372",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 4.723251104354858,
+        "usage": {
+          "prompt_tokens": 341,
+          "completion_tokens": 41
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 386,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.8767576217651367,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 411,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.187246799468994,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 421,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"1065627\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "1065627",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.707656383514404,
+        "usage": {
+          "prompt_tokens": 435,
+          "completion_tokens": 44
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 436,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\":",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.185126781463623,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 437,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"3391547\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "3391547",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.095762491226196,
+        "usage": {
+          "prompt_tokens": 330,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 440,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"4423559\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "4423559",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.473093032836914,
+        "usage": {
+          "prompt_tokens": 451,
+          "completion_tokens": 47
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 452,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"9196472\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9196472",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.888579607009888,
+        "usage": {
+          "prompt_tokens": 519,
+          "completion_tokens": 47
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 478,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"14767844\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "14767844",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.243558883666992,
+        "usage": {
+          "prompt_tokens": 349,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 491,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"56893404\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "56893404",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.07721471786499,
+        "usage": {
+          "prompt_tokens": 328,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 507,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"7433668\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "7433668",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.49294376373291,
+        "usage": {
+          "prompt_tokens": 493,
+          "completion_tokens": 47
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 513,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"12770738\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7\n]}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "12770738",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 6.2967143058776855,
+        "usage": {
+          "prompt_tokens": 611,
+          "completion_tokens": 49
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 514,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"16256507\", \"sentences\": [\n    8,\n    9\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "16256507",
+          "sentences": [
+            8,
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.7601728439331055,
+        "usage": {
+          "prompt_tokens": 649,
+          "completion_tokens": 31
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 521,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"34873974\", \"sentences\": [\n    14,\n    14\n",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.226236343383789,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 527,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"1617327\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "1617327",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.296092748641968,
+        "usage": {
+          "prompt_tokens": 432,
+          "completion_tokens": 44
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 535,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"39368721\", \"sentences\": [\n  17,\n  18,\n  19,\n  20,\n  21\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "39368721",
+          "sentences": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 7.110845327377319,
+        "usage": {
+          "prompt_tokens": 839,
+          "completion_tokens": 43
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 554,
+      "raw": {
+        "raw_response": "{\"label\": \"CONTRADICT\", \"doc_id\": \"381602\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "381602",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.773385047912598,
+        "usage": {
+          "prompt_tokens": 499,
+          "completion_tokens": 24
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 569,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"3155731\", \"sentences\": [\n 0,\n 1,\n 2,\n 3\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "3155731",
+          "sentences": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 4.29145622253418,
+        "usage": {
+          "prompt_tokens": 275,
+          "completion_tokens": 35
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 578,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"8764879\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7,\n 8\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "8764879",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.825470685958862,
+        "usage": {
+          "prompt_tokens": 522,
+          "completion_tokens": 50
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 598,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"25742130\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "25742130",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 5.157931089401245,
+        "usage": {
+          "prompt_tokens": 513,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 613,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"9638032\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9638032",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.528874397277832,
+        "usage": {
+          "prompt_tokens": 446,
+          "completion_tokens": 44
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 636,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"24294572\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4,\n 5,\n 6,\n 7\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "24294572",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.736141204833984,
+        "usage": {
+          "prompt_tokens": 511,
+          "completion_tokens": 47
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 660,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"2522977\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "2522977",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.470545530319214,
+        "usage": {
+          "prompt_tokens": 393,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 692,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"24088502\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "24088502",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 5.472091913223267,
+        "usage": {
+          "prompt_tokens": 653,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 756,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27134527\", \"sentences\": [\n 0,\n 1,\n 2,\n 3,\n 4\n]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27134527",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 4.895969867706299,
+        "usage": {
+          "prompt_tokens": 353,
+          "completion_tokens": 38
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 768,
+      "raw": {
+        "raw_response": "{\"label\": \"NOINFO\", \"doc_id\": \"19497526\", \"sentences\": []}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "19497526",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 4.7247326374053955,
+        "usage": {
+          "prompt_tokens": 485,
+          "completion_tokens": 23
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 775,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.068300247192383,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 785,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.594803094863892,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 793,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.864046096801758,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 805,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.917654514312744,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 811,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.3977580070495605,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 830,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.087982892990112,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 845,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.118135929107666,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 859,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.855053424835205,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 873,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.2760207653045654,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 880,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.6290574073791504,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 882,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.100369215011597,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 903,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.8973238468170166,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 904,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.8764936923980713,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 913,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.970569372177124,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 922,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.528602123260498,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 957,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.901463508605957,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 960,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.067779302597046,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 971,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.130393981933594,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 975,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.869657516479492,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 982,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.676884174346924,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1014,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.4315717220306396,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1021,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.373197317123413,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1029,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.10752272605896,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1086,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.757282972335815,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1089,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.384643316268921,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1107,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.842691421508789,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1110,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.735358715057373,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1121,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.430497169494629,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1130,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.656282424926758,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1132,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.6897647380828857,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1137,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.5840442180633545,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1144,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.958896160125732,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1191,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.0568952560424805,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1232,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.632096529006958,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1270,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.409381866455078,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1272,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.653135299682617,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1274,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.0402350425720215,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1279,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.4395811557769775,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1298,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.092533111572266,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1320,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.8216936588287354,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1336,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.6387779712677,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1370,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 4.696397542953491,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1382,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.6310181617736816,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1385,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 3.270097017288208,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    }
+  ],
+  "k=5": [
+    {
+      "claim_id": 36,
+      "raw": {
+        "raw_response": "{\n    \"label\": \"CONTRADICT\",\n    \"doc_id\": \"21636085\",\n    \"sentences\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        10\n    ]\n}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "21636085",
+          "sentences": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 12.121358871459961,
+        "usage": {
+          "prompt_tokens": 2025,
+          "completion_tokens": 71
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": true,
+        "error_stage": "1. \u68c0\u7d22\u672a\u627e\u5230 (Not Found)",
+        "gold_label": "NOINFO",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 42,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": \"27889071\",\n  \"sentences\": []\n}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "27889071",
+          "sentences": []
+        },
+        "parse_status": "success",
+        "gen_time": 8.530859470367432,
+        "usage": {
+          "prompt_tokens": 1938,
+          "completion_tokens": 27
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "3. \u88c5\u8fdb\u53bb\u4e86\u4f46\u6a21\u578b\u8bfb\u9519 (LLM Error)",
+        "gold_label": "CONTRADICT",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 56,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"13814480\",\n  \"sentences\": [\n    2,\n    3,\n    4,\n    5\n  ]\n}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "13814480",
+          "sentences": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 10.81071662902832,
+        "usage": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 45
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 70,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"5956380\",\n  \"sentences\": [\n    6\n  ]\n}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "5956380",
+          "sentences": [
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 10.115869522094727,
+        "usage": {
+          "prompt_tokens": 1904,
+          "completion_tokens": 33
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 99,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": \"44947611\",\n  \"sentences\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5\n  ]\n}",
+        "parsed_json": {
+          "label": "NOINFO",
+          "doc_id": "44947611",
+          "sentences": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 10.943105220794678,
+        "usage": {
+          "prompt_tokens": 1849,
+          "completion_tokens": 53
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "NOINFO",
+        "pred_label": "NOINFO"
+      }
+    },
+    {
+      "claim_id": 130,
+      "raw": {
+        "raw_response": "{\"label\": \"SUPPORT\", \"doc_id\": \"27768226\", \"sentences\": [2, 10, 11, 20, 686]}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "27768226",
+          "sentences": [
+            2,
+            10,
+            11,
+            20,
+            686
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 5.2424702644348145,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": false,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 132,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.679915428161621,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 143,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.399138689041138,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 171,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.028764486312866,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 183,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.290974855422974,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 185,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.801134586334229,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 212,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.32811164855957,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 216,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.825244665145874,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 237,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.34458041191101,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 238,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.708634376525879,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 239,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.772203207015991,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 294,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.78000545501709,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 312,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.484908819198608,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 314,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.04533576965332,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 362,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.9442665576934814,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 385,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.957781553268433,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 386,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.754271984100342,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 411,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.657084703445435,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 421,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 5.980504751205444,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 436,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.605032920837402,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 437,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.484482288360596,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 440,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.329073667526245,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 452,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.755046129226685,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 478,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.923642158508301,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 491,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.905584573745728,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 507,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.02433967590332,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 513,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.982815027236938,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 514,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.751585960388184,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 521,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.586725234985352,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 527,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.556682825088501,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 535,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.088833332061768,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 554,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.608704328536987,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 569,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"CONTRADICT\",\n  \"",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.402123212814331,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 578,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"CONTRADICT\",\n  \"doc_id\": \"8764879\",\n  \"sentences\": [\n    3,\n    4,\n    5,\n    6,\n    7\n  ]\n}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "8764879",
+          "sentences": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 9.565058708190918,
+        "usage": {
+          "prompt_tokens": 1700,
+          "completion_tokens": 51
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 598,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"CONTRADICT\",\n  \"doc_id\": \"46695481\",\n  \"sentences\": [\n    9\n  ]\n}",
+        "parsed_json": {
+          "label": "CONTRADICT",
+          "doc_id": "46695481",
+          "sentences": [
+            9
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 10.580505132675171,
+        "usage": {
+          "prompt_tokens": 1982,
+          "completion_tokens": 35
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "CONTRADICT",
+        "pred_label": "CONTRADICT"
+      }
+    },
+    {
+      "claim_id": 613,
+      "raw": {
+        "raw_response": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"9638032\",\n  \"sentences\": [\n    3,\n    4,\n    5,\n    6\n  ]\n}",
+        "parsed_json": {
+          "label": "SUPPORT",
+          "doc_id": "9638032",
+          "sentences": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "parse_status": "success",
+        "gen_time": 10.73840880393982,
+        "usage": {
+          "prompt_tokens": 1886,
+          "completion_tokens": 45
+        }
+      },
+      "eval": {
+        "is_correct_label": true,
+        "is_valid_citation": true,
+        "error_stage": null,
+        "gold_label": "SUPPORT",
+        "pred_label": "SUPPORT"
+      }
+    },
+    {
+      "claim_id": 636,
+      "raw": {
+        "raw_response": "500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+        "parsed_json": null,
+        "parse_status": "api_error",
+        "gen_time": 13.14277195930481,
+        "usage": {}
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 660,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 10.02576994895935,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 692,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.698139667510986,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 756,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.067832231521606,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 768,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.064359903335571,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 775,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.893821477890015,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 785,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.709723234176636,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 793,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.336044073104858,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 805,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.6781325340271,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 811,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.697609186172485,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 830,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.945205211639404,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 845,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.317565679550171,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 859,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.718396663665771,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 873,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.386692762374878,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 880,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.57256007194519,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 882,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.058212757110596,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 903,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.355159282684326,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 904,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.042677879333496,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 913,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.933355331420898,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 922,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.236364603042603,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 957,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.505127191543579,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 960,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.105777502059937,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 971,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.49985384941101,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 975,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.02556824684143,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 982,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.8626298904418945,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1014,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.564173936843872,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1021,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.578752040863037,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1029,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.59046745300293,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1086,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.503100872039795,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1089,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.047837495803833,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1107,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.9523255825042725,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1110,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.474752187728882,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1121,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.662644386291504,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1130,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.731147289276123,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1132,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.311923503875732,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1137,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.48173999786377,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1144,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.944283246994019,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1191,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 6.744251012802124,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1232,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.95297122001648,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1270,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.10183072090149,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1272,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.770122289657593,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1274,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.742629766464233,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1279,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 9.777055501937866,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "NOINFO",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1298,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.445884704589844,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1320,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.57385778427124,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1336,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.746830940246582,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1370,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.72753620147705,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1382,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 8.284125328063965,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "CONTRADICT",
+        "pred_label": null
+      }
+    },
+    {
+      "claim_id": 1385,
+      "raw": {
+        "raw_response": "",
+        "parsed_json": null,
+        "parse_status": "json_decode_error",
+        "gen_time": 7.344760417938232,
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      },
+      "eval": {
+        "is_correct_label": false,
+        "is_valid_citation": false,
+        "error_stage": "parse_error",
+        "gold_label": "SUPPORT",
+        "pred_label": null
+      }
+    }
+  ]
+}
